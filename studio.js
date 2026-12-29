@@ -1,0 +1,5 @@
+﻿function studio(){
+ if(!dev)return home()
+ function complete(page){S.start??=Date.now();S.done=titles.map((_,i)=>i);S.end=Date.now();S.current=null;S.slide=0;S.line=CONFIG.letter.length;S.landed=false;go(page)}
+ return panel('TEST • Private rehearsal',button('Opening',()=>{S=fresh();player=0;go('home')})+titles.map((t,i)=>button(t,()=>{S.start??=Date.now();S.done=S.done.filter(v=>v!==i);S.round=null;S.current=i;S.reveal=true;go('card')})).join('')+button('All badges',()=>{S.awards=[...story.badges,'Professional Yapper','Passenger Princess','Certified Foodie','Questionable Artist','Arcade Champion','Photogenic Disaster','Shopping Addict','Mind Reader','Competitive Menace','Human GPS','Speed Demon','Green Flag Detected','Fashion Disaster','Main Character Energy','Memory Maker','Golden Hour','Adventure Completed'];go('rewards')})+['prize','wrapped','final','ask'].map(p=>button(p,()=>complete(p))).join('')+['Yes','Think','No'].map((t,i)=>button(t,()=>{S.answer=i;S.date=new Date().toLocaleDateString();S.frame=0;complete(i?'end':'movie')})).join('')+button('Reset test',()=>{clearMedia();S=fresh();go('studio')}))+gamesPage()
+}

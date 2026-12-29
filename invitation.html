@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="assets/icons/192.png" />
+    <title>Adventure card studio</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      canvas {
+        width: 4in;
+        display: block;
+        margin: 16px auto;
+      }
+      body {
+        background: #fff5e4;
+      }
+      @media print {
+        @page {
+          margin: 0;
+        }
+        body {
+          background: white;
+        }
+        main {
+          display: none;
+        }
+        canvas {
+          border-radius: 0;
+          break-after: page;
+          margin: 0 auto;
+          width: 4in;
+          height: 6in;
+        }
+        canvas:last-child {
+          break-after: auto;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h2>4 × 6 postcard</h2>
+      <label>Published HTTPS game URL<input type="url" id="url" placeholder="https://…" /></label
+      ><button id="make">Create card</button>
+      <div id="tools" hidden>
+        <button id="front">Front PNG</button><button id="back">Back PNG</button
+        ><button onclick="print()">Print both sides</button>
+      </div>
+      <p id="status"></p>
+    </main>
+    <canvas hidden id="a" width="1200" height="1800"></canvas
+    ><canvas hidden id="b" width="1200" height="1800"></canvas>
+    <script src="config.js"></script>
+    <script src="qr.js"></script>
+    <script src="invitation.js"></script>
+  </body>
+</html>

@@ -1,0 +1,20 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1000" preserveAspectRatio="none">
+<defs>
+<linearGradient id="sea" x2="0" y2="1"><stop stop-color="#198cc9"/><stop offset=".4" stop-color="#32d8dc"/><stop offset="1" stop-color="#a3f5d4"/></linearGradient>
+<g id="mount"><path fill="#328a99" d="M0 450L93 498 152 480 236 547 303 521 349 551 432 562 517 634H0"/><path fill="#206385" d="M0 470L69 547 152 480 93 589 208 551 303 521 223 613 430 562 385 636H0"/><path fill="#189688" d="M0 547Q100 502 149 591Q208 560 249 601Q321 580 373 626H0"/><path fill="#47bd79" d="M0 588Q183 562 317 636H0"/></g>
+<g id="cloud" fill="#fffef0"><path d="M0 60Q25 20 83 42Q138 -45 215 34Q255 12 288 54L349 64H0"/></g>
+<path id="leaf" d="M0 0Q115 -138 295 -52L231 -55 216 -43 222 -58 192 -53 165 -28 175 -52 145 -45 120 -16 127 -41 90 -30 62 -8 64 -24Z"/>
+<g id="palm" fill="#073e51"><path d="M-135 600Q70 299 0 0Q103 223 -67 600"/><use href="#leaf"/><use href="#leaf" transform="rotate(40)"/><use href="#leaf" transform="rotate(85)"/><use href="#leaf" transform="rotate(144)"/><use href="#leaf" transform="rotate(220)"/><use href="#leaf" transform="rotate(302)"/></g>
+<g id="bush" fill="#08666a"><use href="#leaf" transform="rotate(-56)"/><use href="#leaf" transform="rotate(-24)"/><use href="#leaf" transform="rotate(7)"/><use href="#leaf" transform="rotate(22)"/></g>
+<style>@media(prefers-reduced-motion:no-preference){use[href="#cloud"]{animation:drift 12s infinite alternate ease-in-out}use[href="#palm"]{animation:sway 5s infinite alternate ease-in-out;transform-origin:50% 80%}@keyframes drift{to{translate:50px 0}}@keyframes sway{to{rotate:1.8deg}}}</style></defs>
+<g opacity=".85"><use href="#cloud" x="160" y="244"/><use href="#cloud" x="1000" y="383"/><use href="#cloud" x="260" y="444"/><use href="#cloud" x="795" y="152"/></g>
+<g fill="none" stroke="#215469" stroke-width="5" stroke-linecap="round"><path d="M309 220q18 -5 30 12q5 -15 24 -16M383 170q12 0 19 10q6 -11 18 -12M1120 289q14 0 20 10q8 -14 24 -13"/></g>
+<use href="#mount"/><use href="#mount" transform="translate(1440 131) scale(-.92 .79)"/>
+<path fill="url(#sea)" d="M0 636H1440V1000H0Z"/>
+<g fill="#fffbd3" opacity=".65"><path d="M0 636h1440l-396 4 143 6-328 6 144 -10zM942 675l290 -9 -75 12zM994 693h161l-127 9zM198 733l333 -12 -212 17zM860 770l370 -15 -178 16zM870 810l202 -4 -163 13zM0 680l337 -5 -81 10z"/></g>
+<path fill="#fffad4" d="M0 771Q375 887 715 849T1440 778V1000H0"/>
+<path fill="#ffda8a" d="M0 788Q348 903 730 867T1440 792V1000H0"/>
+<use href="#palm" transform="translate(56 86) scale(1.14)"/><use href="#palm" transform="translate(1352 70) scale(-1.08 1.08)"/>
+<use href="#bush" transform="translate(0 990) scale(1.7)"/><use href="#bush" transform="translate(1440 990) scale(-1.7 1.7)"/>
+<use href="#bush" transform="translate(220 1070) scale(1.1)"/><use href="#bush" transform="translate(1220 1070) scale(-1.1 1.1)"/>
+</svg>
